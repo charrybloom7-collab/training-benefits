@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From Constitutional Reform to National Priority The Evolution of Jóvenes Construyendo el Futuro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#26142B;
+  --wine:#7C2340;
+  --rose:#B23A5A;
+  --saffron:#DFA33C;
+  --teal:#1F6F6B;
+  --paper:#EFEDE7;
+  --paper-2:#FAF9F6;
+  --slate:#6A5A66;
+  --line:rgba(38,20,43,.15);
+  --disp:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'Newsreader',Georgia,serif;
+  --mono:'DM Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  margin:0;background:var(--paper-2);color:var(--ink);
+  font-family:var(--body);font-size:19px;line-height:1.74;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--wine);text-underline-offset:3px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 26px}
+.narrow{max-width:800px}
+
+/* header */
+.hdr{
+  position:sticky;top:0;z-index:60;background:rgba(250,249,246,.93);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.hdr-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand-mk{
+  width:40px;height:40px;border-radius:12px;background:var(--wine);color:#fff;
+  display:grid;place-items:center;font-family:var(--disp);font-weight:800;font-size:14px;
+  letter-spacing:-.3px;box-shadow:0 0 0 3px rgba(124,35,64,.14);
+}
+.brand-tx b{display:block;font-family:var(--disp);font-weight:800;font-size:16px;letter-spacing:-.4px;line-height:1.15;max-width:19ch}
+.brand-tx span{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:2.2px;color:var(--slate);text-transform:uppercase;margin-top:3px}
+.nav{display:flex;align-items:center;gap:22px}
+.nav a{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:1.4px;text-transform:uppercase;
+  text-decoration:none;color:var(--slate);transition:color .2s;
+}
+.nav a:hover{color:var(--wine)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:9px 12px;font-family:var(--mono);font-size:11px;letter-spacing:1.3px;color:var(--ink);cursor:pointer}
+
+/* hero */
+.hero{position:relative;background:var(--ink);color:#EDE2EA;overflow:hidden;padding:84px 0 90px}
+.hero:before{
+  content:"";position:absolute;inset:0;opacity:.55;
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 26px);
+}
+.hero:after{
+  content:"";position:absolute;width:720px;height:720px;right:-280px;top:-300px;border-radius:50%;
+  background:radial-gradient(circle,rgba(178,58,90,.5),transparent 66%);
+}
+.hero .wrap{position:relative;z-index:2}
+h1{
+  font-family:var(--disp);font-weight:800;font-size:clamp(2.2rem,5vw,3.9rem);
+  line-height:1.03;letter-spacing:-2px;margin:0 0 34px;color:#fff;max-width:21ch;
+}
+.hero p{font-size:1.1rem;line-height:1.78;max-width:68ch;color:#CBB8C4;margin:0}
+.hero a{color:var(--saffron)}
+.hero a:hover{color:#fff}
+
+/* growth-to-permanence rail */
+.growth{display:flex;align-items:flex-end;gap:8px;margin:52px 0 0;height:120px}
+.g{
+  flex:1;border-radius:9px 9px 4px 4px;
+  transform-origin:bottom;transform:scaleY(0);animation:grow .6s forwards;
+}
+@keyframes grow{to{transform:scaleY(1)}}
+
+/* sections */
+section{padding:88px 0}
+.band{background:var(--paper)}
+h2{
+  font-family:var(--disp);font-weight:800;font-size:clamp(1.8rem,3.6vw,2.5rem);
+  line-height:1.1;letter-spacing:-1.2px;margin:0 0 26px;max-width:25ch;
+}
+h2:before{content:"";display:block;width:54px;height:4px;border-radius:2px;background:var(--saffron);margin-bottom:22px}
+p{margin:0 0 22px}
+p:last-child{margin-bottom:0}
+.rule{height:1px;background:var(--line);border:0;margin:0}
+
+/* dark bands */
+.closing{background:var(--ink);color:#D7C6D1;position:relative;overflow:hidden}
+.closing:before{
+  content:"";position:absolute;inset:0;opacity:.45;
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 1px,transparent 1px 26px);
+}
+.closing .wrap{position:relative;z-index:2}
+.closing h2{color:#fff}
+.closing a{color:var(--saffron)}
+.closing a:hover{color:#fff}
+.teal-mark h2:before{background:var(--teal)}
+
+/* footer */
+footer{background:#1B0E20;color:#A08FA0;padding:68px 0 32px;font-size:.96rem}
+.f-top{display:grid;grid-template-columns:1.6fr 1fr;gap:44px;padding-bottom:42px;border-bottom:1px solid rgba(255,255,255,.1)}
+footer h5{font-family:var(--mono);font-size:10.5px;letter-spacing:2.3px;text-transform:uppercase;color:#fff;margin:0 0 18px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:11px}
+footer a{color:#A08FA0;text-decoration:none;transition:color .2s}
+footer a:hover{color:var(--saffron)}
+.f-brand b{font-family:var(--disp);font-weight:800;font-size:1.35rem;color:#fff;letter-spacing:-.6px;display:block;margin-bottom:22px;max-width:16ch;line-height:1.15}
+.socials{display:flex;gap:11px}
+.socials a{
+  width:41px;height:41px;border:1px solid rgba(255,255,255,.18);border-radius:11px;
+  display:grid;place-items:center;transition:background .2s,border-color .2s,transform .2s;
+}
+.socials a:hover{background:var(--saffron);border-color:var(--saffron);transform:translateY(-3px)}
+.socials svg{width:17px;height:17px;fill:#C3B0BF}
+.socials a:hover svg{fill:#26142B}
+.f-btm{padding-top:26px;font-family:var(--mono);font-size:10.5px;letter-spacing:1.3px;text-transform:uppercase;color:#7A687A}
+
+@media(max-width:900px){.f-top{grid-template-columns:1fr;gap:34px}}
+@media(max-width:760px){
+  body{font-size:17.5px}
+  .nav{position:fixed;inset:78px 0 auto;background:var(--paper-2);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:8px 26px 20px;display:none}
+  .nav.open{display:flex}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .burger{display:block}
+  section{padding:62px 0}
+  .hero{padding:60px 0 66px}
+  .growth{height:86px;gap:6px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#top">
+      <span class="brand-mk">JCF</span>
+      <span class="brand-tx"><b>Jóvenes Construyendo el Futuro</b><span>STPS · México</span></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="#purpose">Original Purpose</a>
+      <a href="#early">Early Growth</a>
+      <a href="#monitoring">Monitoring</a>
+      <a href="#periods">Registration Periods</a>
+      <a href="#constitutional">Constitutional Status</a>
+      <a href="#next">What Comes Next</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <div class="wrap">
+    <h1>From Constitutional Reform to National Priority The Evolution of Jóvenes Construyendo el Futuro</h1>
+    <div class="narrow">
+      <p>Government social programs rarely remain static, and Jóvenes Construyendo el Futuro is no exception. Since its creation, the initiative has expanded its reach, tightened its verification procedures, and most significantly in recent developments, taken a major step toward permanence: elevation to constitutional rank. Understanding this evolution offers useful context for anyone trying to gauge the program's long-term stability.</p>
+    </div>
+
+    <div class="growth" aria-hidden="true" id="growth"></div>
+  </div>
+</div>
+
+<section id="purpose">
+  <div class="wrap narrow">
+    <h2>The Program's Original Purpose</h2>
+    <p>At launch, the initiative was framed primarily as a response to the "nini" phenomenon, the substantial population of young Mexicans neither studying nor working, combined with a broader concern about youth vulnerability to informal or even criminal economic activity in regions with limited job opportunities. The founding logic combined labor market policy with social stability policy, a dual framing that has persisted throughout the program's expansion.</p>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section id="early" class="band">
+  <div class="wrap narrow">
+    <h2>Early Growth and Refinement</h2>
+    <p>In its initial years, the <a href="https://jovenesconstruyendoellfuturo.mx/beca-jovenes-construyendo-el-futuro/">jovenes construyendo el futuro becas</a> program focused heavily on building out its network of registered work centers and establishing the basic digital infrastructure needed to match apprentices with training sites at national scale. Over time, STPS introduced more rigorous documentation standards, including the stricter photo verification rules now in place, largely in response to attempts at fraud, duplicate registrations, and misuse of the program by some work centers seeking free labor without providing genuine training.</p>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section id="monitoring">
+  <div class="wrap narrow">
+    <h2>Expansion of Monitoring and Compliance</h2>
+    <p>As the program matured, monitoring mechanisms became more robust. Rather than simply approving work centers and apprentices and stepping back, STPS built out systems for tracking attendance, verifying that training activities matched what was declared during registration, and following up on complaints or irregularities. This shift reflects lessons learned from a program operating at massive national scale, where a small percentage of bad actors, either among applicants attempting fraud or work centers cutting corners, can represent a significant absolute number of cases.</p>
+  </div>
+</section>
+
+<section id="periods" class="band">
+  <div class="wrap narrow">
+    <h2>Multiple Registration Periods Per Year</h2>
+    <p>Rather than a single annual enrollment window, the program has increasingly operated through multiple linkage periods or "etapas" throughout the year, allowing continuous opportunities for young people to enter the program as work centers report new available slots of <a href="https://jovenesconstruyendoellfuturo.mx/beca-jovenes-construyendo-el-futuro/">de cuanto es la beca de jovenes construyendo el futuro</a>. This structural choice reflects an effort to make the program more responsive and less bottlenecked than a once-a-year application cycle would allow.</p>
+  </div>
+</section>
+
+<section id="constitutional" class="closing teal-mark">
+  <div class="wrap narrow">
+    <h2>The Move Toward Constitutional Status</h2>
+    <p>Perhaps the most significant recent development is the approval, by the Mexican Senate, of a measure elevating Jóvenes Construyendo el Futuro to constitutional rank. In practical terms, embedding a social program into the constitution makes it substantially more resistant to being eliminated, defunded, or restructured by future administrations without a much higher political and legal bar than an ordinary policy change would require. This move signals a clear intention: rather than treating the initiative as one administration's signature project, its architects aim to establish it as a permanent feature of the Mexican social welfare and labor policy landscape.</p>
+  </div>
+</section>
+
+<section id="changes">
+  <div class="wrap narrow">
+    <h2>What Constitutional Status Changes and What It Doesn't</h2>
+    <p>Constitutional recognition primarily affects the program's institutional durability rather than its day-to-day operating rules. The registration process, eligibility criteria, and stipend structure aren't automatically altered by this legal change; what changes is the difficulty of dismantling or dramatically shrinking the program in the future without amending the constitution itself, a far more involved process than adjusting a federal budget line item.</p>
+  </div>
+</section>
+
+<section id="planning" class="band">
+  <div class="wrap narrow">
+    <h2>Implications for Long-Term Planning</h2>
+    <p>For young people considering whether to build career plans around eventually accessing this kind of support, and for businesses weighing whether it's worth investing time in becoming a registered work center, constitutional status offers a meaningful signal of stability. Programs subject to elimination with each change in federal administration create planning uncertainty; a constitutionally anchored program, by contrast, suggests continuity that businesses and communities can build longer-term expectations around.</p>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section id="next">
+  <div class="wrap narrow">
+    <h2>What Might Come Next</h2>
+    <p>Following this legal elevation, it's reasonable to expect continued refinement rather than dramatic redesign, further tightening of anti-fraud measures, potential adjustments to the targeting methodology as socioeconomic data updates, and possibly expanded categories of eligible work centers as the program's administrators identify gaps in coverage. The core structure, a paid, twelve-month, government-funded training placement for out-of-school, unemployed young adults, appears likely to remain the program's defining feature for the foreseeable future.</p>
+  </div>
+</section>
+
+<section id="last" class="closing">
+  <div class="wrap narrow">
+    <h2>A Program Built to Last</h2>
+    <p>From a modest initial rollout to a constitutionally protected national initiative, the <a href="https://docs.google.com/document/d/1-B-wRYpT0c2pMebAMmR78xCDOSwaulaGKdEXGyi1qmM/edit?tab=t.0#heading=h.sorwnwbdlwyl">trajectory of Jóvenes Construyendo el Futuro</a> reflects a broader bet by Mexican policymakers: that structured, paid workforce training for young people yields returns, economic and social, significant enough to justify permanent, protected investment. Whether that bet pays off at the scale intended will depend heavily on continued oversight of work center quality and tutor engagement, but the institutional foundation for a long-running program is now firmly in place.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <b>Jóvenes Construyendo el Futuro</b>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.25-1.5 1.55-1.5H16.7V4.6c-.3 0-1.3-.13-2.47-.13-2.45 0-4.13 1.5-4.13 4.24v2.19H7.4V14h2.7v8h3.4z"/></svg></a>
+          <a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.5 3h3.1l-6.8 7.8L21.8 21h-6.2l-4.4-5.8L6 21H2.9l7.3-8.3L2.5 3h6.4l4 5.3L17.5 3zm-1.1 16.1h1.7L7.7 4.8H5.9l10.5 14.3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 4.6c2.4 0 2.7 0 3.6.05.9.04 1.4.2 1.7.32.43.17.74.37 1.06.7.33.32.53.63.7 1.06.12.3.28.8.32 1.7.05.9.05 1.2.05 3.6s0 2.7-.05 3.6c-.04.9-.2 1.4-.32 1.7-.17.43-.37.74-.7 1.06-.32.33-.63.53-1.06.7-.3.12-.8.28-1.7.32-.9.05-1.2.05-3.6.05s-2.7 0-3.6-.05c-.9-.04-1.4-.2-1.7-.32a2.9 2.9 0 01-1.06-.7 2.9 2.9 0 01-.7-1.06c-.12-.3-.28-.8-.32-1.7C4.6 14.7 4.6 14.4 4.6 12s0-2.7.05-3.6c.04-.9.2-1.4.32-1.7.17-.43.37-.74.7-1.06a2.9 2.9 0 011.06-.7c.3-.12.8-.28 1.7-.32.9-.05 1.2-.05 3.6-.05M12 3c-2.44 0-2.75.01-3.7.06-.96.04-1.6.2-2.18.42-.6.23-1.1.54-1.6 1.04-.5.5-.81 1-1.04 1.6-.22.57-.38 1.22-.42 2.18C3.01 9.25 3 9.56 3 12s.01 2.75.06 3.7c.04.96.2 1.6.42 2.18.23.6.54 1.1 1.04 1.6.5.5 1 .81 1.6 1.04.57.22 1.22.38 2.18.42.95.05 1.26.06 3.7.06s2.75-.01 3.7-.06c.96-.04 1.6-.2 2.18-.42.6-.23 1.1-.54 1.6-1.04.5-.5.81-1 1.04-1.6.22-.57.38-1.22.42-2.18.05-.95.06-1.26.06-3.7s-.01-2.75-.06-3.7c-.04-.96-.2-1.6-.42-2.18a4.5 4.5 0 00-1.04-1.6 4.5 4.5 0 00-1.6-1.04c-.57-.22-1.22-.38-2.18-.42C14.75 3.01 14.44 3 12 3zm0 4.38A4.62 4.62 0 1016.62 12 4.62 4.62 0 0012 7.38zm0 7.62A3 3 0 1115 12a3 3 0 01-3 3zm5.88-7.8a1.08 1.08 0 11-1.08-1.08 1.08 1.08 0 011.08 1.08z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.6 7.2s-.2-1.4-.8-2c-.75-.8-1.6-.8-2-.85C16 4.2 12 4.2 12 4.2h-.02s-4 0-6.8.15c-.4.05-1.25.05-2 .85-.6.6-.8 2-.8 2S2.2 8.8 2.2 10.5v1.6c0 1.65.2 3.3.2 3.3s.2 1.4.8 2c.75.8 1.75.78 2.2.86 1.6.15 6.8.2 6.8.2s4 0 6.8-.16c.4-.05 1.25-.05 2-.85.6-.6.8-2 .8-2s.2-1.65.2-3.3v-1.6c0-1.65-.2-3.3-.2-3.3zM10 14.3V8.9l5.15 2.72L10 14.3z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.94 5.5a1.94 1.94 0 11-3.88 0 1.94 1.94 0 013.88 0zM3.2 8.9h3.6V21H3.2V8.9zm5.9 0h3.45v1.65h.05c.48-.9 1.65-1.85 3.4-1.85 3.63 0 4.3 2.3 4.3 5.3V21h-3.6v-5.85c0-1.4-.03-3.2-2-3.2-2 0-2.3 1.52-2.3 3.1V21H9.1V8.9z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Contents</h5>
+        <ul>
+          <li><a href="#purpose">The Program's Original Purpose</a></li>
+          <li><a href="#early">Early Growth and Refinement</a></li>
+          <li><a href="#monitoring">Expansion of Monitoring and Compliance</a></li>
+          <li><a href="#periods">Multiple Registration Periods Per Year</a></li>
+          <li><a href="#constitutional">The Move Toward Constitutional Status</a></li>
+          <li><a href="#changes">What Constitutional Status Changes and What It Doesn't</a></li>
+          <li><a href="#planning">Implications for Long-Term Planning</a></li>
+          <li><a href="#next">What Might Come Next</a></li>
+          <li><a href="#last">A Program Built to Last</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-btm">© 2026 Jóvenes Construyendo el Futuro</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var g=document.getElementById('growth');
+  var col=['#7C2340','#892947','#922F4A','#A03B51','#B04A52','#C05C50','#CF7249','#D98C41','#DFA33C','#1F6F6B'];
+  var h=[22,28,34,42,50,58,68,78,90,100];
+  for(var i=0;i<10;i++){
+    var d=document.createElement('span');
+    d.className='g';
+    d.style.background=col[i];
+    d.style.height=h[i]+'%';
+    d.style.animationDelay=(i*0.06)+'s';
+    g.appendChild(d);
+  }
+  var b=document.getElementById('burger'),n=document.getElementById('nav');
+  b.addEventListener('click',function(){
+    var o=n.classList.toggle('open');
+    b.setAttribute('aria-expanded',o);
+  });
+  n.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded',false)});
+  });
+})();
+</script>
+</body>
+</html>
+
